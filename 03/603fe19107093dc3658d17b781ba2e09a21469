@@ -1,0 +1,22 @@
+wezterm-input-types/src/lib.rs
+  s_ed2ae644e60a03::t_3ac5263a435594 1714-1736,2405
+  s_ed2ae644e60a03::t_deabceb0b93d18 2406-2464
+docs/changelog.md
+  s_ed2ae644e60a03::t_eef7dac6c2a3bc 163-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "03603fe19107093dc3658d17b781ba2e09a21469",
+  "prompts": {},
+  "sessions": {
+    "s_ed2ae644e60a03": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_de46a0fe0ffeMK0d26cLSgI1KH",
+        "model": "unknown"
+      },
+      "human_author": "zt11822 <zt11822@eminxing.com>"
+    }
+  }
+}
